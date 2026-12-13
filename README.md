@@ -9,15 +9,18 @@ Dark gradient background with animated blurred orbs, frosted-glass cards, a floa
 - **Hero** — photo in a glass frame, rotating roles (AI Builder / Full-Stack Developer / Gemini Student Ambassador / Content Creator)
 - **About & Skills** — languages, web, AI/ML, platforms, DSA & cybersecurity basics
 - **Projects** — filterable by category (Web / AI / Android & Desktop / IoT), click any card for full details, tech stack and links:
-  - [Bharat AI](https://bharat-ai-zeta.vercel.app/) — live AI chat platform (Next.js, Groq + Gemini, NextAuth, Redis)
-  - Sahayak — Chrome side-panel AI agent (Manifest V3, Gemini)
+  - [Bharat AI](https://bharat-ai-zeta.vercel.app/) — live AI chat platform (Next.js, Groq + Gemini, NextAuth, Redis) · [repo](https://github.com/himanshu-29-max/bharat-ai)
+  - [Sahayak](https://github.com/himanshu-29-max/Sahayak-Extension) — Chrome side-panel AI agent (Manifest V3, Gemini)
   - EcoSwarm — solar pond-cleaning boat swarm (team leader, prototype)
-  - Myraa — local PC voice assistant (FastAPI, Ollama, faster-whisper, Live2D avatar)
-  - CAA Login — Sophos Client Authentication rebuilt as an Android app (TCP+TLS, TLV protocol)
-  - AutoRamBoost — Windows RAM booster (Python, live-verified 90.5% → 66.6%)
-  - Masai Downloader — universal video downloader desktop app (yt-dlp)
+  - Myraa — local PC voice assistant (FastAPI, Ollama, faster-whisper, Live2D avatar) · repo private
+  - [CAA Login](https://github.com/himanshu-29-max/Client-Mobile) — Sophos Client Authentication rebuilt as an Android app (TCP+TLS, TLV protocol)
+  - [AutoRamBoost](https://github.com/himanshu-29-max/Auto-Ram-Bost) — Windows RAM booster (Python, live-verified 90.5% → 66.6%)
+  - [Masai Downloader](https://github.com/himanshu-29-max/masai-downloader) — universal video downloader desktop app (yt-dlp)
   - NirmanDrishti — Seva First Innovation Challenge 2026 entry
-  - OpenJarvis local setup · IoT systems (campus attendance, night patrol rover)
+  - IoT systems (campus attendance, night patrol rover)
+  - [Netflix Movie Clustering](https://github.com/himanshu-29-max/netflix-movie-clustering) — Python ML clustering project
+  - [Private Messenger](https://github.com/himanshu-29-max/Private_Messanger) — privacy-focused messaging (Kotlin/TypeScript)
+  - [Price Tracker](https://github.com/himanshu-29-max/Price-Traccker-) — JavaScript price tracking project
 - **Achievements** — Gemini Student Ambassador, Certificate of Excellence in Evaluation (Vishleshan i-Hub, IIT Patna + Masai), and more
 - **Certificates** — 60+ certificates & badges grouped by category: AI & Data (IBM, Intel, Microsoft, TCS, Tata), Cybersecurity (CSC, Deloitte, Tata, Mastercard), Virtual Job Simulations (JP Morgan, Goldman Sachs, EY, Fidelity, Accenture), Masai / IIT Patna / Masai Live badges, 21 Google Cloud Skill Badges and 2 IBM SkillsBuild badges on Credly, and recognition certificates — with links to the [public certificate folder](https://drive.google.com/drive/folders/1hGS3LrG7BITEBJ0KKNHVg6kpKmCS1BoF?usp=sharing), [Credly (Google Cloud)](https://www.credly.com/users/himanshu-ranjan.a7dc1e69) and [Credly (IBM)](https://www.credly.com/users/himanshu-ranjan.e1abb796)
 - **Education** — B.Tech CSE, Sandip University · IIT Patna + Masai AI/ML program · Class 12 (Bihar Board, U.H.S. Madhopur-Bastwara, Darbhanga) · Class 10 (CBSE, Public School Bela, Darbhanga)
