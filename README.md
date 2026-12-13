@@ -19,7 +19,7 @@ Dark gradient background with animated blurred orbs, frosted-glass cards, a floa
   - NirmanDrishti — Seva First Innovation Challenge 2026 entry
   - OpenJarvis local setup · IoT systems (campus attendance, night patrol rover)
 - **Achievements** — Gemini Student Ambassador, Certificate of Excellence in Evaluation (Vishleshan i-Hub, IIT Patna + Masai), and more
-- **Certificates** — 40+ certificates & badges grouped by category: AI & Data (IBM, Intel, Microsoft, TCS, Tata), Cybersecurity (CSC, Deloitte, Tata, Mastercard), Virtual Job Simulations (JP Morgan, Goldman Sachs, EY, Fidelity, Accenture), Masai / IIT Patna / Masai Live badges, and recognition certificates — with a link to the [public certificate folder](https://drive.google.com/drive/folders/1hGS3LrG7BITEBJ0KKNHVg6kpKmCS1BoF?usp=sharing)
+- **Certificates** — 60+ certificates & badges grouped by category: AI & Data (IBM, Intel, Microsoft, TCS, Tata), Cybersecurity (CSC, Deloitte, Tata, Mastercard), Virtual Job Simulations (JP Morgan, Goldman Sachs, EY, Fidelity, Accenture), Masai / IIT Patna / Masai Live badges, 21 Google Cloud Skill Badges and 2 IBM SkillsBuild badges on Credly, and recognition certificates — with links to the [public certificate folder](https://drive.google.com/drive/folders/1hGS3LrG7BITEBJ0KKNHVg6kpKmCS1BoF?usp=sharing), [Credly (Google Cloud)](https://www.credly.com/users/himanshu-ranjan.a7dc1e69) and [Credly (IBM)](https://www.credly.com/users/himanshu-ranjan.e1abb796)
 - **Education** — B.Tech CSE, Sandip University · IIT Patna + Masai AI/ML program · Class 12 (Bihar Board, U.H.S. Madhopur-Bastwara, Darbhanga) · Class 10 (CBSE, Public School Bela, Darbhanga)
 - **Contact** — LinkedIn, GitHub, email and phone, all one tap away
 
